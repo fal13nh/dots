@@ -1,0 +1,9 @@
+map . set hidden!
+map D delete
+cmd mkdir ${{
+    printf "Name new folder: "
+    read -r ans
+    [ -n "$ans" ] && mkdir -p -- "$ans"
+}}
+map M mkdir
+map e $nvim "$f"
