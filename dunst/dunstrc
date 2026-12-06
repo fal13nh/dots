@@ -66,19 +66,19 @@
     per_monitor_dpi = false
 
 [urgency_low]
-    background = "#222222"
+    background = "#000000"
     foreground = "#bbbbbb"
-    frame_color = "#444444"
+    frame_color = "#000000"
     timeout = 3
 
 [urgency_normal]
-    background = "#222222"
+    background = "#000000"
     foreground = "#eeeeee"
-    frame_color = "#444444"
+    frame_color = "#000000"
     timeout = 3
 
 [urgency_critical]
-    background = "#005577"
+    background = "#444444"
     foreground = "#eeeeee"
     frame_color = "#005577"
     timeout = 5
